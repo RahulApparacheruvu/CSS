@@ -1,0 +1,233 @@
+/*
+  Microsoft Entra workforce company branding
+  Consolidated premium theme using Microsoft-documented selectors only.
+
+  Priority colors:
+  Yami / Black Bulls: charcoal, midnight black, violet, steel, antique gold
+  Attack on Titan: regiment green and restrained crimson
+  Gear 5: cloud white, soft pink, electric cyan
+  Hunter x Hunter: subtle emerald links
+*/
+
+body {
+  color: #18151c !important;
+  background-color: #07070a !important;
+  font-family: "Segoe UI", Arial, sans-serif !important;
+}
+
+.ext-background-image {
+  background-color: #07070a !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+}
+
+.ext-vertical-split-main-section {
+  color: #18151c !important;
+  background-color: #d8dce0 !important;
+  background-image: linear-gradient(135deg, #fffdf8, #ddd5e5 48%, #c8d8df) !important;
+}
+
+.ext-vertical-split-background-image-container {
+  background-color: #07070a !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+}
+
+.ext-sign-in-box {
+  color: #18151c !important;
+  background-color: #eeeef0 !important;
+  background-image: linear-gradient(135deg, #fffefa, #ddd9e2 52%, #cbd4d9) !important;
+  border: 2px solid #b99243 !important;
+  border-radius: 28px !important;
+  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.52), 0 0 36px rgba(104, 75, 145, 0.32), 0 0 24px rgba(185, 146, 67, 0.24) !important;
+}
+
+.ext-title {
+  color: #18151c !important;
+  font-size: 31px !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+}
+
+.ext-subtitle {
+  color: #48414e !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+}
+
+.ext-input.ext-text-box {
+  min-height: 50px !important;
+  color: #18151c !important;
+  -webkit-text-fill-color: #18151c !important;
+  background-color: #ffffff !important;
+  border: 2px solid #aeb9c0 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 9px 22px rgba(0, 0, 0, 0.16) !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+}
+
+.ext-input.ext-text-box:hover {
+  color: #18151c !important;
+  -webkit-text-fill-color: #18151c !important;
+  background-color: #ffffff !important;
+  border-color: #684b91 !important;
+}
+
+.ext-input.ext-text-box:focus,
+.ext-input.ext-text-box:focus:hover {
+  color: #18151c !important;
+  -webkit-text-fill-color: #18151c !important;
+  background-color: #ffffff !important;
+  border-color: #63cfe9 !important;
+  box-shadow: 0 0 0 4px rgba(99, 207, 233, 0.24), 0 0 24px rgba(104, 75, 145, 0.20) !important;
+  outline: 2px solid transparent !important;
+}
+
+.ext-input.ext-text-box.ext-has-error {
+  border-color: #8f2f39 !important;
+  box-shadow: 0 0 0 4px rgba(143, 47, 57, 0.16) !important;
+}
+
+.ext-button.ext-primary {
+  min-height: 50px !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background-color: #07070a !important;
+  background-image: linear-gradient(115deg, #242127, #050507 38%, #73479d 72%, #d0aa55) !important;
+  border: 2px solid #b99243 !important;
+  border-radius: 15px !important;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.40), 0 0 30px rgba(104, 75, 145, 0.34), 0 0 20px rgba(185, 146, 67, 0.26) !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+}
+
+.ext-button.ext-primary:hover {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background-color: #050507 !important;
+  border-color: #d0aa55 !important;
+  box-shadow: 0 0 0 4px rgba(104, 75, 145, 0.20), 0 0 38px rgba(104, 75, 145, 0.38), 0 0 26px rgba(208, 170, 85, 0.30) !important;
+}
+
+.ext-button.ext-primary:focus,
+.ext-button.ext-primary:focus:hover {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background-color: #050507 !important;
+  border-color: #63cfe9 !important;
+  box-shadow: 0 0 0 4px rgba(99, 207, 233, 0.24), 0 0 36px rgba(104, 75, 145, 0.34) !important;
+  outline: 2px solid transparent !important;
+}
+
+.ext-button.ext-primary:active {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background-color: #050507 !important;
+  border-color: #d0aa55 !important;
+}
+
+.ext-button.ext-secondary {
+  min-height: 48px !important;
+  color: #18151c !important;
+  -webkit-text-fill-color: #18151c !important;
+  background-color: #ffffff !important;
+  background-image: linear-gradient(135deg, #ffffff, #ece8ef, #e0e8eb) !important;
+  border: 2px solid #aeb9c0 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 9px 22px rgba(0, 0, 0, 0.15) !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+.ext-button.ext-secondary:hover {
+  color: #18151c !important;
+  -webkit-text-fill-color: #18151c !important;
+  background-color: #ffffff !important;
+  border-color: #684b91 !important;
+}
+
+.ext-button.ext-secondary:focus,
+.ext-button.ext-secondary:focus:hover {
+  color: #18151c !important;
+  -webkit-text-fill-color: #18151c !important;
+  background-color: #ffffff !important;
+  border-color: #63cfe9 !important;
+  box-shadow: 0 0 0 4px rgba(99, 207, 233, 0.22) !important;
+  outline: 2px solid transparent !important;
+}
+
+.ext-button.ext-secondary:active {
+  color: #18151c !important;
+  -webkit-text-fill-color: #18151c !important;
+  background-color: #e8e8eb !important;
+}
+
+a,
+a:link,
+.ext-link {
+  color: #563778 !important;
+  -webkit-text-fill-color: #563778 !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+}
+
+a:hover,
+.ext-link:hover {
+  color: #2b8065 !important;
+  -webkit-text-fill-color: #2b8065 !important;
+  text-decoration: underline !important;
+}
+
+a:focus,
+a:focus:hover,
+.ext-link:focus,
+.ext-link:focus:hover {
+  color: #563778 !important;
+  -webkit-text-fill-color: #563778 !important;
+  text-decoration: underline !important;
+  outline: 2px solid #b99243 !important;
+  outline-offset: 2px !important;
+}
+
+a:active,
+.ext-link:active {
+  color: #8f2f39 !important;
+  -webkit-text-fill-color: #8f2f39 !important;
+}
+
+.ext-error {
+  color: #8f2f39 !important;
+  -webkit-text-fill-color: #8f2f39 !important;
+  font-weight: 600 !important;
+}
+
+.ext-boilerplate-text {
+  color: #48414e !important;
+  -webkit-text-fill-color: #48414e !important;
+}
+
+.ext-promoted-fed-cred-box {
+  color: #18151c !important;
+  -webkit-text-fill-color: #18151c !important;
+  background-color: #ffffff !important;
+  border: 2px solid #aeb9c0 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 9px 22px rgba(0, 0, 0, 0.15) !important;
+}
+
+.ext-footer {
+  color: #d9dde0 !important;
+  background-color: #07070a !important;
+  border-top: 1px solid #684b91 !important;
+}
+
+.ext-footer-links,
+.ext-footer-item,
+.ext-debug-item {
+  color: #d9dde0 !important;
+  -webkit-text-fill-color: #d9dde0 !important;
+}

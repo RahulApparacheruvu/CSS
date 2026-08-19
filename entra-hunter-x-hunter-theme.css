@@ -1,0 +1,114 @@
+/* Microsoft Entra workforce company branding
+   Hunter x Hunter-inspired theme: mint energy, emerald, sky cyan, and warm coral.
+   Header hidden. Light glass surface keeps all Microsoft sign-in and MFA text readable.
+*/
+body {
+  color: #12241d !important;
+  background-color: #102a24;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  letter-spacing: -0.01em;
+}
+.ext-background-image,
+.ext-vertical-split-background-image-container {
+  background-color: #102a24;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+.ext-vertical-split-main-section {
+  color: #12241d !important;
+  background-color: #e9fff5;
+  background-image: linear-gradient(145deg, #f9fffb, #e2fff1 48%, #e7f8ff);
+}
+.ext-sign-in-box {
+  color: #12241d !important;
+  background-color: rgba(242,255,249, 0.95);
+  background-image: linear-gradient(145deg, rgba(255,255,255,0.98), rgba(226,255,241,0.95) 48%, rgba(231,248,255,0.95));
+  border: 1px solid rgba(255,255,255,0.96);
+  border-radius: 34px;
+  box-shadow: 0 30px 82px rgba(7,43,34,0.38), 0 14px 38px rgba(24,142,91,0.18), 0 0 34px rgba(255,104,100,0.16), 0 0 46px rgba(50,204,200,0.14), inset 0 1px 0 #ffffff;
+}
+.ext-title,
+h1,h2,h3,.text-title {
+  color: #12241d !important;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  text-shadow: 0 1px 0 rgba(255,255,255,0.90);
+}
+.ext-subtitle,
+p,label,legend,.text-body,.text-caption {
+  color: #SUB12241d !important;
+  text-shadow: none !important;
+}
+.ext-input.ext-text-box,
+input[type="text"],input[type="email"],input[type="password"],input[type="tel"] {
+  min-height: 50px;
+  box-sizing: border-box;
+  color: #12241d !important;
+  -webkit-text-fill-color: #12241d !important;
+  caret-color: #16905e;
+  background-color: #ffffff !important;
+  background-image: linear-gradient(125deg,#ffffff,#f1fff7 55%,#eefcff);
+  border: 1px solid #9fceb8;
+  border-radius: 16px;
+  box-shadow: 0 10px 26px rgba(7,43,34,0.15), inset 0 1px 0 #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  text-shadow: none !important;
+  transition: background-color 180ms ease, border-color 180ms ease, box-shadow 220ms ease;
+}
+.ext-input.ext-text-box:hover,
+input[type="text"]:hover,input[type="email"]:hover,input[type="password"]:hover,input[type="tel"]:hover,
+.ext-input.ext-text-box:focus,
+input[type="text"]:focus,input[type="email"]:focus,input[type="password"]:focus,input[type="tel"]:focus {
+  color: #12241d !important;
+  -webkit-text-fill-color: #12241d !important;
+  background-color: #ffffff !important;
+  border-color: #16905e;
+  box-shadow: 0 0 0 4px rgba(24,170,117,0.22), 0 14px 32px rgba(7,43,34,0.18);
+  outline: 2px solid transparent;
+}
+.ext-button.ext-primary,
+button[type="submit"],input[type="submit"] {
+  min-height: 50px;
+  color: #BUTTON_12241d !important;
+  -webkit-text-fill-color: #BUTTON_12241d !important;
+  background-color: #ffffff !important;
+  background-image: linear-gradient(120deg,#24a96f,#087f59 48%,#22a7ae);
+  border: 1px solid #BUTTON_9fceb8;
+  border-radius: 17px;
+  box-shadow: 0 14px 34px rgba(7,43,34,0.22), 0 0 22px rgba(255,104,100,0.16), inset 0 1px 0 #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  text-shadow: none !important;
+}
+.ext-button.ext-primary:hover,
+.ext-button.ext-primary:focus,
+button[type="submit"]:hover,button[type="submit"]:focus,
+input[type="submit"]:hover,input[type="submit"]:focus {
+  border-color: #16905e;
+  box-shadow: 0 0 0 4px rgba(24,170,117,0.22), 0 0 28px rgba(50,204,200,0.20), 0 16px 38px rgba(7,43,34,0.22);
+  outline: 2px solid transparent;
+}
+.ext-button.ext-secondary {
+  min-height: 50px;
+  color: #12241d !important;
+  -webkit-text-fill-color: #12241d !important;
+  background-color: rgba(255,255,255,0.72);
+  border: 1px solid #9fceb8;
+  border-radius: 17px;
+  font-weight: 650;
+}
+a,a:link,.ext-link {
+  color: #087b65 !important;
+  -webkit-text-fill-color: #087b65 !important;
+  text-decoration: none;
+  font-weight: 650;
+  text-shadow: none !important;
+}
+a:hover,.ext-link:hover { color:#087b65_HOVER !important; -webkit-text-fill-color:#087b65_HOVER !important; text-decoration:underline; }
+a:focus,.ext-link:focus { outline:2px solid #16905e; outline-offset:2px; }
+.ext-error { color:#bd3444 !important; -webkit-text-fill-color:#bd3444 !important; font-weight:650; }
+.ext-boilerplate-text,.ext-footer,.ext-footer-links,.ext-footer-item,.ext-debug-item { color:#SUB12241d !important; -webkit-text-fill-color:#SUB12241d !important; }
+.ext-promoted-fed-cred-box { color:#12241d !important; -webkit-text-fill-color:#12241d !important; background-color:rgba(255,255,255,0.74); border:1px solid #9fceb8; border-radius:17px; }
+@media (prefers-reduced-motion:reduce) { .ext-input.ext-text-box,.ext-button.ext-primary,.ext-button.ext-secondary,a,.ext-link { transition:none; } }

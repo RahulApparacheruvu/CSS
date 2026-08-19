@@ -1,0 +1,263 @@
+/*
+  Microsoft Entra workforce company branding
+  Gear 5 glass theme - guaranteed readable edition
+
+  Design decision:
+  The sign-in surface is intentionally light/pearl so Microsoft-rendered
+  headings, identity text, MFA registration text, and controls remain readable
+  across sign-in and security-registration pages.
+*/
+
+body {
+  color: #17111f !important;
+  background-color: #171127;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.ext-background-image,
+.ext-vertical-split-background-image-container {
+  background-color: #24163f;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.ext-vertical-split-main-section {
+  color: #17111f !important;
+  background-color: #eee8f5;
+  background-image: linear-gradient(145deg, #fffdf8, #f5eaff 48%, #e7f9ff);
+}
+
+/* Light Liquid Glass card prevents black-on-dark and white-on-white failures. */
+.ext-sign-in-box {
+  color: #17111f !important;
+  background-color: rgba(255, 253, 248, 0.94);
+  background-image: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.98),
+    rgba(255, 232, 246, 0.95) 32%,
+    rgba(235, 229, 255, 0.95) 64%,
+    rgba(225, 248, 255, 0.95)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.96);
+  border-radius: 34px;
+  box-shadow:
+    0 30px 82px rgba(17, 8, 38, 0.46),
+    0 14px 38px rgba(105, 66, 164, 0.24),
+    0 0 34px rgba(255, 65, 108, 0.15),
+    0 0 46px rgba(80, 201, 235, 0.16),
+    inset 0 1px 0 #ffffff,
+    inset 1px 0 0 rgba(255, 255, 255, 0.92),
+    inset -1px 0 0 rgba(95, 207, 238, 0.24),
+    inset 0 -1px 0 rgba(255, 91, 157, 0.20);
+}
+
+/* Microsoft-documented title/subtitle selectors. */
+.ext-title {
+  color: #17111f !important;
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.90);
+}
+
+.ext-subtitle {
+  color: #3d334c !important;
+  font-size: 16px;
+  font-weight: 450;
+  line-height: 1.5;
+  text-shadow: none;
+}
+
+/* Safe fallback for headings and normal text on Microsoft challenge pages. */
+h1,
+h2,
+h3,
+p,
+label,
+legend,
+.text-title,
+.text-body,
+.text-caption {
+  color: #17111f !important;
+  text-shadow: none !important;
+}
+
+/* Inputs and account display remain white with strong dark text. */
+.ext-input.ext-text-box,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"] {
+  min-height: 50px;
+  box-sizing: border-box;
+  color: #17111f !important;
+  -webkit-text-fill-color: #17111f !important;
+  caret-color: #7046ff;
+  background-color: #ffffff !important;
+  background-image: linear-gradient(125deg, #ffffff, #fffafd 55%, #f3fcff);
+  border: 1px solid #c9bdd8;
+  border-radius: 16px;
+  box-shadow:
+    0 10px 26px rgba(40, 20, 72, 0.16),
+    inset 0 1px 0 #ffffff,
+    inset 0 -1px 0 rgba(132, 98, 255, 0.12);
+  font-size: 16px;
+  font-weight: 500;
+  text-shadow: none !important;
+  transition: background-color 180ms ease, border-color 180ms ease, box-shadow 220ms ease;
+}
+
+.ext-input.ext-text-box:hover,
+input[type="text"]:hover,
+input[type="email"]:hover,
+input[type="password"]:hover,
+input[type="tel"]:hover {
+  color: #0d0913 !important;
+  -webkit-text-fill-color: #0d0913 !important;
+  background-color: #ffffff !important;
+  border-color: #55cce9;
+}
+
+.ext-input.ext-text-box:focus,
+.ext-input.ext-text-box:focus:hover,
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="tel"]:focus {
+  color: #0d0913 !important;
+  -webkit-text-fill-color: #0d0913 !important;
+  background-color: #ffffff !important;
+  border-color: #55cce9;
+  box-shadow:
+    0 0 0 4px rgba(85, 204, 233, 0.24),
+    0 0 26px rgba(132, 98, 255, 0.20),
+    0 14px 32px rgba(40, 20, 72, 0.20);
+  outline: 2px solid transparent;
+}
+
+.ext-input.ext-text-box.ext-has-error {
+  border-color: #d62f5c;
+  box-shadow: 0 0 0 4px rgba(214, 47, 92, 0.16);
+}
+
+/* Primary action: dark violet text on pearl glass. */
+.ext-button.ext-primary,
+button[type="submit"],
+input[type="submit"] {
+  min-height: 50px;
+  color: #17111f !important;
+  -webkit-text-fill-color: #17111f !important;
+  background-color: #ffffff !important;
+  background-image: linear-gradient(120deg, #ffffff, #f9edff 34%, #e4faff 68%, #fff1c9);
+  border: 1px solid #bcaad1;
+  border-radius: 17px;
+  box-shadow:
+    0 14px 34px rgba(40, 20, 72, 0.22),
+    0 0 24px rgba(255, 65, 108, 0.14),
+    0 0 18px rgba(85, 204, 233, 0.14),
+    inset 0 1px 0 #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  text-shadow: none !important;
+}
+
+.ext-button.ext-primary:hover,
+.ext-button.ext-primary:focus,
+button[type="submit"]:hover,
+button[type="submit"]:focus,
+input[type="submit"]:hover,
+input[type="submit"]:focus {
+  color: #08050c !important;
+  -webkit-text-fill-color: #08050c !important;
+  background-color: #ffffff !important;
+  border-color: #55cce9;
+  box-shadow:
+    0 0 0 4px rgba(85, 204, 233, 0.24),
+    0 0 30px rgba(132, 98, 255, 0.24),
+    0 16px 38px rgba(40, 20, 72, 0.24);
+  outline: 2px solid transparent;
+}
+
+/* Secondary action. */
+.ext-button.ext-secondary {
+  min-height: 50px;
+  color: #2a173d !important;
+  -webkit-text-fill-color: #2a173d !important;
+  background-color: rgba(255, 255, 255, 0.70);
+  border: 1px solid #c9bdd8;
+  border-radius: 17px;
+  box-shadow: 0 10px 26px rgba(40, 20, 72, 0.16);
+  font-size: 16px;
+  font-weight: 650;
+  text-shadow: none !important;
+}
+
+/* Strong, readable Gear 5 cyan-blue links on the light card. */
+a,
+a:link,
+.ext-link {
+  color: #005f8f !important;
+  -webkit-text-fill-color: #005f8f !important;
+  text-decoration: none;
+  font-weight: 650;
+  text-shadow: none !important;
+}
+
+a:hover,
+.ext-link:hover {
+  color: #003f67 !important;
+  -webkit-text-fill-color: #003f67 !important;
+  text-decoration: underline;
+}
+
+a:focus,
+a:focus:hover,
+.ext-link:focus,
+.ext-link:focus:hover {
+  color: #003f67 !important;
+  -webkit-text-fill-color: #003f67 !important;
+  text-decoration: underline;
+  outline: 2px solid #55cce9;
+  outline-offset: 2px;
+}
+
+.ext-error {
+  color: #b42348 !important;
+  -webkit-text-fill-color: #b42348 !important;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.ext-boilerplate-text {
+  color: #4e425b !important;
+  -webkit-text-fill-color: #4e425b !important;
+}
+
+.ext-promoted-fed-cred-box {
+  color: #17111f !important;
+  -webkit-text-fill-color: #17111f !important;
+  background-color: rgba(255, 255, 255, 0.72);
+  border: 1px solid #c9bdd8;
+  border-radius: 17px;
+}
+
+.ext-footer,
+.ext-footer-links,
+.ext-footer-item,
+.ext-debug-item {
+  color: #3d334c !important;
+  -webkit-text-fill-color: #3d334c !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ext-input.ext-text-box,
+  .ext-button.ext-primary,
+  .ext-button.ext-secondary,
+  a,
+  .ext-link {
+    transition: none;
+  }
+}
